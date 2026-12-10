@@ -1,11 +1,11 @@
 {
-  "tokensToday": 1029712,
-  "tokensMonth": 9157497,
-  "estCostToday": 0.6466,
-  "estCostMonth": 6.6378,
+  "tokensToday": 0,
+  "tokensMonth": 9407301,
+  "estCostToday": 0,
+  "estCostMonth": 6.8386,
   "dailyLimit": 50000000,
   "monthlyLimit": 500000000,
-  "dailyPct": 0.0206,
-  "monthlyPct": 0.0183,
-  "updatedAt": "2026-12-09T23:23:49.501256+00:00"
+  "dailyPct": 0.0,
+  "monthlyPct": 0.0188,
+  "updatedAt": "2026-12-10T01:23:49.550178+00:00"
 }
